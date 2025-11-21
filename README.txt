@@ -1,0 +1,1 @@
+Para poder interpretar los datos se debe correr de forma secuencial dando paso a paso todo el recorrido para que no presente errores.
